@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Radley:ital@0;1&display=swap&family=DM+Sans:wght@400;500;600&display=swap');
+
+:root {
+  --font-display: 'Radley', serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  --color-background: #f7f3ed;
+  --color-text: #1f1f1f;
+  --color-text-muted: #555;
+  --color-eyebrow: #6e6e6e;
+  --color-button-bg: #1f1f1f;
+  --color-button-text: #ffffff;
+
+  --font-size-eyebrow: 0.85rem;
+  --font-size-button: 0.95rem;
+
+  --font-weight-semibold: 600;
+
+  --radius-button: 6px;
+
+  --space-sm: 16px;
+  --space-md: 20px;
+  --space-lg: 24px;
+  --space-xl: 36px;
+  --space-section-desktop: 80px;
+  --space-section-mobile: 64px;
+
+  --transition-default: transform 0.2s ease, opacity 0.2s ease;
+}

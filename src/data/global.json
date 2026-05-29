@@ -1,0 +1,21 @@
+{
+    "site": {
+        "title": "mythos",
+        "lang": "pt-BR",
+        "canonical_url": "",
+        "site_name": "mythos",
+        "theme_color": "#000"
+    },
+    "schema": {
+        "context": "https://schema.org"
+    },
+    "hero": {
+        "eyebrow": "Hey, this is",
+        "title": "mythos",
+        "description": "A clean setup for creating fast, polished websites with organized templates, Sass styles, modular scripts, and optimized assets.",
+        "cta": {
+            "label": "Get started",
+            "url": "https://github.com/charliepeanut/mythos"
+        }
+    }
+}
